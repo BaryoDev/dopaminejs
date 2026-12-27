@@ -38,10 +38,10 @@
         "@size-limit/preset-small-lib": "^12.1.0",
         "jsdom": "^28.1.0",
         "size-limit": "^12.1.0",
-        "typescript": "^7.0.2",
-        "vite": "^8.4.0",
+        "typescript": "^7.1.2",
+        "vite": "^8.4.6",
         "vitest": "^4.1.12",
-        "vue": "^3.5.46"
+        "vue": "^3.5.48"
     },
     "size-limit": [
         {
